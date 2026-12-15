@@ -6,6 +6,7 @@
 
 📍 **Beirut, Lebanon** · Open to **Software Engineering** & **Backend / Cloud** opportunities
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Taha%20Sammoury-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/taha-sammoury-b1a5a2276/)
 [![Email](https://img.shields.io/badge/Email-tahasammoury2019%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tahasammoury2019@gmail.com)
 [![Docker Hub](https://img.shields.io/badge/Docker%20Hub-taha3133-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://hub.docker.com/u/taha3133)
 [![GitHub Repositories](https://img.shields.io/badge/Repositories-7%2B%20Projects-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tahasammoury?tab=repositories)
